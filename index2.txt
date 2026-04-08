@@ -1,0 +1,26 @@
+
+// Navegação entre sites
+const siteTabs = document.querySelectorAll('.site-tab');
+const siteContent = document.getElementById('site-content');
+
+const exampleClients = {
+  "nova-vida": ["Cliente A", "Cliente B"],
+  "dangereux": ["Cliente C", "Cliente D"],
+  "tuni-sate": ["Cliente E"],
+  "camama": ["Cliente F", "Cliente G"],
+  "filda": ["Cliente H"],
+  "pacifica": ["Cliente I", "Cliente J"],
+};
+
+siteTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    const site = tab.dataset.site;
+    const clients = exampleClients[site] || [];
+    siteContent.innerHTML = `<ul class="list-disc pl-5">${clients.map(c => `<li>${c}</li>`).join('')}</ul>`;
+  });
+});
+
+// Scroll suave
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}

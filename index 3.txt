@@ -1,0 +1,8 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Botão ativo das abas */
+.site-tab.active {
+  background-color: #1e40af; /* Azul mais escuro */
+}

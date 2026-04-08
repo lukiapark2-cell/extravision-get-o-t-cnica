@@ -1,0 +1,8 @@
+extravision-site/
+│
+├─ index.html
+├─ styles.css
+├─ js/
+│   └─ main.js
+├─ assets/
+│   └─ logo.png   (coloque o seu logo aqui)
